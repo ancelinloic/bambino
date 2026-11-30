@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#a8512b">
+<meta name="description" content="Archive des premières fois d'un enfant : frise, souvenirs, photos et vidéos.">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="stylesheet" href="style.css">
+<title>Bambino</title>
+</head>
+<body>
+<header><h1>Bambino</h1></header>
+<main id="vue" tabindex="-1"></main>
+<nav aria-label="Navigation principale">
+  <button data-vue="frise"><span aria-hidden="true">🌱</span>Frise</button>
+  <button data-vue="idees"><span aria-hidden="true">💡</span>Idées</button>
+  <button data-vue="reglages"><span aria-hidden="true">⚙️</span>Réglages</button>
+</nav>
+<div id="toast" role="status" hidden></div>
+
+<script src="firebase-config.js"></script>
+<script src="logique.js"></script>
+<script src="sync.js"></script>
+<script src="photos.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
